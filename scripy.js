@@ -1,0 +1,1 @@
+confirm("Uydigilarin geyligini bilishadimi ?")
